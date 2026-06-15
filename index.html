@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caça ao 3B ADM</title>
+
+  <!-- Fonte Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* TELAS */
+    .tela {
+      width: 100%;
+      height: 100vh;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .ativa {
+      display: flex;
+    }
+
+    /* CORES */
+    :root {
+      --azul-escuro: #0B1F4D;
+    }
+
+    /* TELA 1 */
+    .texto1-t1 {
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--azul-escuro);
+      margin-bottom: 16px;
+    }
+
+    .texto2-t1 {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--azul-escuro);
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+
+    .botao {
+      background-color: var(--azul-escuro);
+      color: white;
+      font-size: 15px;
+      font-weight: 400;
+      padding: 14px 40px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .botao:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    /* TELA 2 */
+    .tela2 {
+      background-color: var(--azul-escuro);
+      color: white;
+    }
+
+    .texto1-t2 {
+      font-size: 15px;
+      font-weight: 400;
+      margin-bottom: 16px;
+      max-width: 500px;
+    }
+
+    .texto2-t2 {
+      font-size: 20px;
+      font-weight: 600;
+      max-width: 600px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TELA 1 -->
+  <div class="tela ativa" id="tela1">
+    <div class="texto1-t1">Caça ao 3B ADM!</div>
+
+    <div class="texto2-t1">
+      Oii Islaine! Sabemos que deve estar nos procurando, então aqui vai uma caça à nossa turma.
+    </div>
+
+    <button class="botao" onclick="irParaTela2()">
+      prossiga
+    </button>
+  </div>
+
+  <!-- TELA 2 -->
+  <div class="tela tela2" id="tela2">
+    <div class="texto1-t2">
+      Que bom que você aceitou! Se precisar voltar ao início, atualize a página.
+    </div>
+
+    <div class="texto2-t2">
+      Onde fica o lugar onde todas as histórias se encontram por meio de palavras?
+    </div>
+  </div>
+
+  <script>
+    function irParaTela2() {
+      document.getElementById("tela1").classList.remove("ativa");
+      document.getElementById("tela2").classList.add("ativa");
+    }
+  </script>
+
+</body>
+</html>
